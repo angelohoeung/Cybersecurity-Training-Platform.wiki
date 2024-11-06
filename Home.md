@@ -1,1 +1,2 @@
-Welcome to the Cybersecurity-Training-Platform wiki!
+# Resources
+- [Useful sample lessons](https://www.hacksplaining.com/lessons)
